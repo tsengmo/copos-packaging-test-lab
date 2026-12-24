@@ -1,0 +1,20 @@
+# Arduino / ESP32
+build/
+*.bin
+*.elf
+*.map
+.cache/
+# Secrets
+secrets.h
+config_secrets.h
+.env
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Tooling / test data
+__pycache__/
+*.pyc
+node_modules/
+*.csv
